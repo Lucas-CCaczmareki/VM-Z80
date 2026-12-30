@@ -113,7 +113,7 @@ bool Project::build(const QStringList &input, const QString &output) {
     if(filesAssembled.empty()) return false;
 
 
-    QString finalBinPath = link(input, output);
+    QString finalBinPath = link(filesAssembled, output);
     if(finalBinPath.isEmpty()) return false;
 
     //acho q esse run n é necessário aqui, mas caso for...

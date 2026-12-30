@@ -278,11 +278,6 @@ void MainWindow::onCommandEntered() {
 }
 
 
-/*
- * O BOTAO TA MANDANDO PATH ERRADO E TA EXPLODINDO O ASSEMBLER
- * A INTERFACE DE COMANDO POR LINHA FUNCIONA
- */
-
 void MainWindow::onAssembleClicked() {
     // ui->consoleOutput->appendPlainText("assemble clicked");
 
@@ -336,7 +331,7 @@ void MainWindow::onStepClicked() {
     if(project->isLoaded()) {
         project->step();
         // updateMemoryView();
-        // ui->consoleOutput->appendPlainText("step");
+        ui->consoleOutput->appendPlainText("step");
     } else {
         ui->consoleOutput->appendPlainText("Nenhum programa carregado na memória");
     }
