@@ -1,0 +1,10 @@
+# O repositório guarda tudo com LF; cada sistema recebe os arquivos com o fim de linha dele
+* text=auto
+
+# O make não aceita bem CRLF
+Makefile text eol=lf
+
+# Binários: nunca converter
+*.bin binary
+*.exe binary
+*.png binary
